@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Peloton Token Refresher",
+  "version": "1.0",
+  "description": "Captures Peloton Bearer tokens and keeps the Peloton MCP server authenticated automatically.",
+
+  "permissions": [
+    "webRequest",
+    "nativeMessaging",
+    "notifications",
+    "storage"
+  ],
+  "host_permissions": [
+    "*://api.onepeloton.com/*"
+  ],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Peloton Token Refresher"
+  },
+
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

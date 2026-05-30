@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Peloton Token Refresher</title>
+  <style>
+    body { font-family: system-ui, sans-serif; width: 280px; padding: 16px; margin: 0; }
+    h2 { font-size: 14px; margin: 0 0 12px; color: #111; }
+    .status { font-size: 13px; color: #444; line-height: 1.5; }
+    .token { font-family: monospace; font-size: 11px; color: #666; word-break: break-all; margin-top: 4px; }
+    .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; }
+    .dot.ok { background: #22c55e; }
+    .dot.none { background: #d1d5db; }
+  </style>
+</head>
+<body>
+  <h2>Peloton Token Refresher</h2>
+  <div class="status" id="status">Loading…</div>
+  <script src="popup.js"></script>
+</body>
+</html>
